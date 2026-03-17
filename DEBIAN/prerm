@@ -1,0 +1,10 @@
+#!/bin/bash
+# Pre-removal script
+
+set -e
+
+echo "Stopping and disabling fan-control service..."
+systemctl stop fan-control.service || true
+systemctl disable fan-control.service || true
+
+exit 0

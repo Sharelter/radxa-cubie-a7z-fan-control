@@ -1,0 +1,18 @@
+Package: radxa-cubie-a7z-fan-control
+Version: 1.0.0
+Section: hardware
+Priority: optional
+Architecture: all
+Depends: systemd, bash
+Maintainer: Sharelter <sharelter@aosc.io>
+Description: Radxa Cubie A7Z PWM Fan Control Service
+ Automatically controls PWM fan speed based on CPU temperature for
+ the Radxa Cubie A7Z board.
+ This service monitors the CPU temperature and adjusts the fan
+ speed accordingly using PWM control.
+ .
+ Features:
+ - Temperature-based automatic fan speed control
+ - Configurable temperature thresholds
+ - Systemd service integration
+ - Designed for Radxa Cubie A7Z

@@ -1,0 +1,20 @@
+[Unit]
+Description=PWM Fan Control Service
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/fan-control.sh
+Restart=always
+RestartSec=5
+User=root
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+
+# Resource limits (optional)
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

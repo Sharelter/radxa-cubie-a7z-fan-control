@@ -1,0 +1,12 @@
+#!/bin/bash
+# Post-installation script
+
+set -e
+
+echo "Enabling fan-control service..."
+systemctl daemon-reload
+systemctl enable fan-control.service
+systemctl start fan-control.service || true
+echo "fan-control service enabled."
+
+exit 0
